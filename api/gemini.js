@@ -62,7 +62,9 @@ export default async function handler(req, res) {
   if (req.method === 'OPTIONS') return res.status(204).end();
   if (req.method !== 'POST') return res.status(405).json({ error: 'Method Not Allowed' });
 
-  const { userQuestion, userContext } = req.body;
+  const { userQuestion, userContext, lang } = req.body;
+  const ANSWER_LANGS = { hi: 'Hindi', kn: 'Kannada', ta: 'Tamil', te: 'Telugu', ml: 'Malayalam' };
+  const answerLang = ANSWER_LANGS[lang] || null;
 
   if (!userQuestion || typeof userQuestion !== 'string') {
     return res.status(400).json({ error: 'Missing or invalid userQuestion' });
@@ -103,7 +105,11 @@ export default async function handler(req, res) {
     if (parts.length > 0) contextPrefix = `[User Context: ${parts.join(' ')}]\n\n`;
   }
 
-  const fullPrompt = `${contextPrefix}User Question: ${trimmed}`;
+  // The page language decides the answer language (the voice guide reads the answer aloud).
+  const langNote = answerLang
+    ? `\n\n[Write "answer" and "follow_ups" in simple, everyday ${answerLang} (${answerLang} script), short sentences a person with little schooling can follow. If you refuse, translate the refusal sentence into ${answerLang} too.]`
+    : '';
+  const fullPrompt = `${contextPrefix}User Question: ${trimmed}${langNote}`;
 
   try {
     const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${apiKey}`, {

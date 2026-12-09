@@ -5,7 +5,7 @@
   var label = document.getElementById('theme-label');
 
   function tr(en) {
-    return (typeof currentLang !== 'undefined' && currentLang === 'hi' && typeof dictionary !== 'undefined' && dictionary[en]) ? dictionary[en] : en;
+    return typeof window.vrT === 'function' ? window.vrT(en) : en;
   }
   function syncLabel() {
     if (!label) return;

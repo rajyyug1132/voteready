@@ -19,6 +19,8 @@
 - Logo: one ballot-unit row (red lamp + blue key) on an ink square (`assets/logo.svg`, `favicon.svg`).
 - Never: violet/purple, cream/paper bg, gradients or glow, side-stripe borders (`border-left` > 1px), gradient text, saffron/green tricolour by reflex.
 - Every new visible string needs a Hindi entry in `translate.js` (`scripts/check_hi_coverage.py`).
+- ...and a Kannada, Tamil, Telugu and Malayalam entry in `i18n/src/{kn,ta,te,ml}.json` (`"ui"` for page strings, `"data"` for checklist/myth/ID text). Then run `python scripts/build_i18n.py` (regenerates `i18n/<lang>.js`, `data/checklist_<lang>.json`, and the language fields in `data/myths.json` / `data/id_documents.json`); `--check` fails on any missing string.
+- Voice guide: `assets/voice.js` (every page, after `app.js`) speaks through `api/tts.js` (Gemini TTS, `GEMINI_API_KEY`, CDN-cached GET) and falls back to `speechSynthesis`. Spoken page help lives in `PAGE_HELP` in `voice.js`; its English text is also a dictionary key, so translate it like any other string.
 - `booth.html` practice EVM: made-up candidates with geometric symbols only (never a real party, name or symbol); keep it labelled "practice only". Station text must stay sourced from the checklist / ECI Handbook.
 - Theme: `localStorage.voteready_theme` (light/dark) overrides the OS setting; the inline head script on every page sets it before paint. Shared page behaviour lives in `assets/app.js` (theme toggle, vibration, service-worker registration).
 - Offline: `sw.js` caches pages/data (network-first) and assets (cache-first). Bump `VERSION` in `sw.js` whenever you add a page or data file, and add it to `CORE`.

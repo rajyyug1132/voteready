@@ -1,10 +1,10 @@
 // VoteReady offline support: pages and data work without signal after one visit.
 // Pages and JSON: network first (fresh when online), cache when offline.
 // Everything else (CSS, JS, fonts, icons): cache first, refreshed in the background.
-const VERSION = 'vr-v2';
+const VERSION = 'vr-v3';
 const CORE = [
   './', 'index.html', 'checklist.html', 'booth.html', 'qa.html', 'map.html',
-  'assets/site.css', 'assets/app.js', 'assets/logo.svg', 'assets/favicon.svg', 'translate.js',
+  'assets/site.css', 'assets/app.js', 'assets/voice.js', 'assets/logo.svg', 'assets/favicon.svg', 'translate.js',
   'data/checklist.json', 'data/checklist_hi.json', 'data/id_documents.json', 'data/myths.json', 'data/voters.json',
   'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css',
   'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js'
