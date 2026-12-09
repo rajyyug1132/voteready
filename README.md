@@ -14,6 +14,8 @@ VoteReady answers the question "I just turned 18 — now what?" through three fe
 
 - **State Map** — An interactive map of all 36 states and union territories with Lok Sabha and Vidhan Sabha seat counts, the state Chief Electoral Officer (CEO) portal link and the 1950 voter helpline. It does not show polling schedules or booth locations; find your booth at [voters.eci.gov.in](https://voters.eci.gov.in).
 
+- **Voice guide, six languages** — English, Hindi, Kannada, Tamil, Telugu and Malayalam. A **Listen** button on every page reads the page aloud, explains how to use it, and can read any text you tap ("Tap to hear"), for voters who find reading hard. Speech uses Gemini's natural voices through `api/tts.js` (each sentence is generated once, then served from Vercel's CDN cache), and falls back to the phone's own voice when offline.
+
 ## Screenshots
 
 | Checklist | Q&A | Map | Landing |
@@ -35,6 +37,8 @@ Claims that could not be verified against these sources were removed rather than
 
 - Plain HTML, CSS and JavaScript, no build step; Bootstrap 5.3 (CDN) with a small theme in `assets/site.css`; D3 for the map
 - Gemini 2.5 Flash for the Q&A feature
+- Gemini text-to-speech (`api/tts.js`) for the voice guide; browser `speechSynthesis` as the offline fallback
+- Translations: Hindi in `translate.js`; Kannada, Tamil, Telugu and Malayalam in `i18n/src/<lang>.json`, built into `i18n/<lang>.js` and `data/*` by `python scripts/build_i18n.py`
 - Vercel serverless function (`api/gemini.js`) as a proxy — the API key lives in Vercel environment variables and is never exposed to the browser
 - localStorage for checklist state persistence
 - Static JSON for verified ECI content

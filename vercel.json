@@ -26,5 +26,10 @@
         }
       ]
     }
-  ]
+  ],
+  "functions": {
+    "api/tts.js": {
+      "maxDuration": 40
+    }
+  }
 }

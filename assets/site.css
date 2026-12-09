@@ -1,7 +1,7 @@
 /* VoteReady — shared theme. Loaded after Bootstrap 5.3.
    Direction: the EVM ballot unit. Stone-grey body, blue vote keys, the red lamp that lights
    when a vote is recorded. Blue = action, red lamp = done, nothing else gets colour.
-   Type: Hanken Grotesk (one family, weight contrast) + Noto Sans Devanagari for Hindi. */
+   Type: Hanken Grotesk (one family, weight contrast) + Noto Sans Devanagari / Kannada / Tamil / Telugu / Malayalam. */
 
 :root,
 [data-bs-theme="light"] {
@@ -26,8 +26,8 @@
   --vr-map-fill: #dcdbd4;
   --vr-map-stroke: #aeaca3;
 
-  --vr-font-head: "Hanken Grotesk", "Noto Sans Devanagari", system-ui, sans-serif;
-  --vr-font-body: "Hanken Grotesk", "Noto Sans Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --vr-font-head: "Hanken Grotesk", "Noto Sans Devanagari", "Noto Sans Kannada", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Malayalam", system-ui, sans-serif;
+  --vr-font-body: "Hanken Grotesk", "Noto Sans Devanagari", "Noto Sans Kannada", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Malayalam", system-ui, -apple-system, "Segoe UI", sans-serif;
 
   --bs-body-bg: var(--vr-bg);
   --bs-body-color: var(--vr-ink);
@@ -503,3 +503,70 @@ a:hover { color: var(--vr-accent-hover); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* ---------- Language menu ---------- */
+.lang-toggle { min-width: 88px; }
+.lang-menu {
+  position: absolute; right: 0; top: calc(100% + 6px); z-index: 1060;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 8px; width: 260px;
+  background: var(--vr-surface); border: 1px solid var(--vr-line); border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.18);
+}
+.lang-menu[hidden] { display: none; }
+.lang-opt {
+  min-height: 52px; border: 1px solid var(--vr-line); border-radius: 10px; background: var(--vr-bg);
+  color: var(--vr-ink); font-size: 1.1rem; font-weight: 600;
+}
+.lang-opt:hover { border-color: var(--vr-accent); color: var(--vr-accent); }
+.lang-opt[aria-checked="true"] { background: var(--vr-accent); border-color: var(--vr-accent); color: var(--vr-accent-ink); }
+@media (max-width: 767.98px) { .lang-menu { left: 0; right: auto; } }
+
+/* ---------- Voice guide ---------- */
+.vr-voice { position: fixed; left: 1rem; bottom: 1rem; z-index: 1055; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; max-width: calc(100vw - 2rem); }
+.vr-voice-fab {
+  display: inline-flex; align-items: center; gap: 0.5rem; min-height: 60px; padding: 0 1.25rem 0 1rem;
+  border: 0; border-radius: 999px; background: var(--vr-accent); color: var(--vr-accent-ink);
+  font-weight: 700; font-size: 1.05rem; box-shadow: 0 4px 0 var(--vr-key-shadow), 0 8px 22px rgba(0, 0, 0, 0.18);
+}
+.vr-voice-fab svg { width: 30px; height: 30px; fill: currentColor; stroke: currentColor; stroke-width: 0; }
+.vr-voice-fab svg .w1, .vr-voice-fab svg .w2 { fill: none; stroke-width: 2; stroke-linecap: round; }
+.vr-voice-fab:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--vr-key-shadow); }
+.vr-voice-fab.is-speaking svg .w1 { animation: vr-wave 1.1s infinite; }
+.vr-voice-fab.is-speaking svg .w2 { animation: vr-wave 1.1s 0.25s infinite; }
+.vr-voice-fab.is-loading { opacity: 0.85; }
+.vr-voice.is-hint .vr-voice-fab { animation: vr-pulse 1.8s 3; }
+@keyframes vr-wave { 0%, 100% { opacity: 1; } 50% { opacity: 0.2; } }
+@keyframes vr-pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.08); } }
+.vr-voice-panel {
+  width: 300px; max-width: 100%; padding: 12px; display: flex; flex-direction: column; gap: 6px;
+  background: var(--vr-surface); border: 1px solid var(--vr-line); border-radius: 14px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  max-height: calc(100vh - 120px); overflow-y: auto;
+}
+.vr-voice-panel[hidden] { display: none; }
+.vr-voice-title { margin: 0 0 2px; font-family: var(--vr-font-head); font-weight: 800; font-size: 1.05rem; }
+.vr-voice-sub { margin: 6px 0 0; font-size: 0.9rem; color: var(--vr-muted); font-weight: 600; }
+.vr-vbtn {
+  display: flex; align-items: center; gap: 0.6rem; min-height: 50px; padding: 0 0.75rem; text-align: left;
+  border: 1px solid var(--vr-line); border-radius: 10px; background: var(--vr-bg); color: var(--vr-ink); font-weight: 600; font-size: 1rem;
+}
+.vr-vbtn:hover { border-color: var(--vr-accent); color: var(--vr-accent); }
+.vr-vbtn-main { background: var(--vr-accent); border-color: var(--vr-accent); color: var(--vr-accent-ink); }
+.vr-vbtn-main:hover { color: var(--vr-accent-ink); background: var(--vr-accent-hover); }
+.vr-vi { display: inline-grid; place-items: center; width: 28px; font-size: 1rem; }
+.vr-switch { display: flex; align-items: center; gap: 0.6rem; min-height: 44px; cursor: pointer; font-size: 0.98rem; }
+.vr-switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.vr-switch-ui { flex: none; width: 44px; height: 26px; border-radius: 999px; background: var(--vr-lamp-off); position: relative; transition: background 0.15s; }
+.vr-switch-ui::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; transition: transform 0.15s; }
+.vr-switch input:checked + .vr-switch-ui { background: var(--vr-accent); }
+.vr-switch input:checked + .vr-switch-ui::after { transform: translateX(18px); }
+.vr-switch input:focus-visible + .vr-switch-ui { outline: 3px solid var(--vr-accent); outline-offset: 2px; }
+.vr-voice-langs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.vr-lang { min-height: 44px; border: 1px solid var(--vr-line); border-radius: 8px; background: var(--vr-bg); color: var(--vr-ink); font-weight: 600; font-size: 0.95rem; padding: 0 4px; }
+.vr-lang[aria-pressed="true"] { background: var(--vr-accent); border-color: var(--vr-accent); color: var(--vr-accent-ink); }
+.vr-voice-toast { margin: 0; padding: 0.5rem 0.75rem; max-width: 300px; border-radius: 10px; background: var(--vr-ink); color: var(--vr-bg); font-size: 0.95rem; }
+.vr-voice-toast[hidden] { display: none; }
+.vr-reading { outline: 3px solid var(--vr-accent); outline-offset: 4px; border-radius: 4px; background-color: var(--vr-accent-soft); }
+html.vr-tap-on main p, html.vr-tap-on main h1, html.vr-tap-on main h2, html.vr-tap-on main h3, html.vr-tap-on main li { cursor: help; }
+body { padding-bottom: 5.5rem; }
+@media (prefers-reduced-motion: reduce) { .vr-voice-fab, .vr-voice-fab svg * , .vr-switch-ui, .vr-switch-ui::after { animation: none !important; transition: none !important; } }
+@media print { .vr-voice { display: none; } }

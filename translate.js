@@ -256,120 +256,244 @@ const dictionary = {
     "New Delhi": "नई दिल्ली",
     "Port Blair": "पोर्ट ब्लेयर",
     "Daman": "दमन",
-    "Kavaratti": "कवरत्ती"
+    "Kavaratti": "कवरत्ती",
+    "Voice guide": "आवाज़ गाइड",
+    "Read this page": "यह पेज सुनें",
+    "How to use this page": "यह पेज कैसे इस्तेमाल करें",
+    "Tap to hear": "छूकर सुनें",
+    "Explain each page when it opens": "हर पेज खुलते ही समझाएँ",
+    "Speak slowly": "धीरे बोलें",
+    "Language": "भाषा",
+    "On": "चालू",
+    "Off": "बंद",
+    "Listen": "सुनें",
+    "Voice for this language needs an internet connection.": "इस भाषा में आवाज़ के लिए इंटरनेट चाहिए।",
+    "First preference": "पहली पसंद",
+    "I have none of these": "मेरे पास इनमें से कोई नहीं है",
+    "You're covered.": "आपके पास सही पहचान पत्र है।",
+    "Carry your {id} on polling day. Your name must also be on the electoral roll.": "मतदान के दिन अपना {id} साथ ले जाएँ। आपका नाम मतदाता सूची में भी होना चाहिए।",
+    "You need one of these.": "आपको इनमें से एक दस्तावेज़ चाहिए।",
+    "You cannot vote without a photo ID. Apply for a Voter ID card with Form 6 at": "बिना फ़ोटो पहचान पत्र के आप वोट नहीं डाल सकते। फ़ॉर्म 6 भरकर मतदाता पहचान पत्र के लिए आवेदन करें:",
+    "You're ready to vote.": "आप वोट देने के लिए तैयार हैं।",
+    "All 8 steps are done. Save your polling-day card to your phone: it opens without signal.": "सभी 8 चरण पूरे हो गए। अपना मतदान-दिवस कार्ड फ़ोन में सेव करें: यह बिना सिग्नल के भी खुलता है।",
+    "Save polling-day card": "मतदान-दिवस कार्ड सेव करें",
+    "Share “Ready to vote”": "“वोट के लिए तैयार” शेयर करें",
+    "My polling-day card": "मेरा मतदान-दिवस कार्ड",
+    "Carry": "साथ ले जाएँ",
+    "Voter ID (EPIC) or one of the 12 accepted photo IDs": "मतदाता पहचान पत्र (EPIC) या 12 मान्य फ़ोटो पहचान पत्रों में से एक",
+    "Check your name and booth": "नाम और बूथ जाँचें",
+    "Poll hours": "मतदान का समय",
+    "They vary by constituency: check your state CEO website": "समय निर्वाचन क्षेत्र के अनुसार अलग होता है: अपने राज्य की CEO वेबसाइट देखें",
+    "Press the blue key, hear the beep, watch the VVPAT slip for 7 seconds": "नीला बटन दबाएँ, बीप सुनें, VVPAT पर्ची 7 सेकंड देखें",
+    "VoteReady is an unofficial student project. Official information: voters.eci.gov.in": "VoteReady एक अनौपचारिक छात्र परियोजना है। आधिकारिक जानकारी: voters.eci.gov.in",
+    "Ready to vote.": "मैं वोट देने के लिए तैयार हूँ।",
+    "First vote, fully prepared with Election Commission sources.": "पहले वोट की पूरी तैयारी, चुनाव आयोग के स्रोतों के साथ।",
+    "Checklist: 8 / 8 done": "चेकलिस्ट: 8 / 8 पूरी",
+    "Saved. Open it from your Downloads or gallery on polling day.": "सेव हो गया। मतदान के दिन इसे डाउनलोड या गैलरी से खोलें।",
+    "Shared.": "शेयर हो गया।",
+    "Image saved. Share it from your gallery.": "तस्वीर सेव हो गई। इसे अपनी गैलरी से शेयर करें।",
+    "I'm ready for my first vote.": "मैं अपने पहले वोट के लिए तैयार हूँ।",
+    "Voter ID card (EPIC)": "मतदाता पहचान पत्र (EPIC)",
+    "Thinking...": "सोच रहा है...",
+    "The AI is busy right now. Please wait a moment and try again, or visit voters.eci.gov.in for official information.": "AI अभी व्यस्त है। थोड़ी देर बाद फिर कोशिश करें, या आधिकारिक जानकारी के लिए voters.eci.gov.in देखें।",
+    "Too many requests right now. Please wait a minute and try again.": "अभी बहुत सारे अनुरोध आ रहे हैं। एक मिनट रुककर फिर कोशिश करें।",
+    "Couldn't reach the server. Check your internet connection and try again.": "सर्वर से संपर्क नहीं हो सका। अपना इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।",
+    "Something went wrong. Please try again, or visit voters.eci.gov.in for official information.": "कुछ गड़बड़ हो गई। फिर कोशिश करें, या आधिकारिक जानकारी के लिए voters.eci.gov.in देखें।",
+    "Welcome to VoteReady. This website helps you get ready to vote, one step at a time. At the top of the screen is a menu with four pages. Checklist shows the eight steps to follow before you vote. Booth lets you practise voting on a model machine. Ask lets you ask a question about voting. State map shows information for your state. To hear any text on the screen, turn on Tap to hear, then tap the text.": "VoteReady में आपका स्वागत है। यह वेबसाइट आपको एक-एक कदम करके वोट देने के लिए तैयार करती है। स्क्रीन के ऊपर चार पेज वाला मेन्यू है। चेकलिस्ट में वोट से पहले के आठ कदम हैं। मतदान केंद्र वाले पेज पर आप एक मॉडल मशीन पर वोट डालने का अभ्यास कर सकते हैं। पूछें वाले पेज पर आप वोट के बारे में सवाल पूछ सकते हैं। राज्य मानचित्र पर आपके राज्य की जानकारी है। स्क्रीन पर कुछ भी सुनने के लिए, छूकर सुनें चालू करें, फिर उस लिखे हुए पर छुएँ।",
+    "This is the checklist page. It has eight steps to get ready to vote. Tap a step to open it, and press Read aloud to hear it. When you finish a step, tick the box next to it. Further down, tap the ID cards you have, to find out if you can vote with them.": "यह चेकलिस्ट का पेज है। इसमें वोट की तैयारी के आठ कदम हैं। किसी कदम को खोलने के लिए उस पर छुएँ, और सुनने के लिए सुनें बटन दबाएँ। कोई कदम पूरा होने पर उसके पास वाले बॉक्स पर निशान लगाएँ। नीचे, आपके पास जो पहचान पत्र हैं उन पर छुएँ, ताकि पता चले कि आप उनसे वोट दे सकते हैं या नहीं।",
+    "This is the practice booth. First, see each station inside a polling booth, one at a time. Press Next to move ahead. Then cast a practice vote: press Ballot on the Control Unit, then press the blue button next to a candidate. This is only practice. The candidates are not real.": "यह अभ्यास मतदान केंद्र है। पहले, मतदान केंद्र के अंदर हर जगह को एक-एक करके देखें। आगे बढ़ने के लिए आगे बटन दबाएँ। फिर अभ्यास वोट डालें: पहले कंट्रोल यूनिट पर बैलट दबाएँ, फिर किसी उम्मीदवार के आगे वाला नीला बटन दबाएँ। यह सिर्फ़ अभ्यास है। उम्मीदवार असली नहीं हैं।",
+    "This is the Ask page. Type your question in the box and press Send, or tap one of the example questions. The answer appears below. Press Read aloud to hear it. Further down, tap a myth to see the real fact.": "यह सवाल पूछने का पेज है। बॉक्स में अपना सवाल लिखें और भेजें दबाएँ, या किसी उदाहरण वाले सवाल पर छुएँ। जवाब नीचे दिखेगा। उसे सुनने के लिए सुनें दबाएँ। और नीचे, किसी भ्रम पर छुएँ और असली तथ्य जानें।",
+    "This is the state map. Choose your state from the list, or tap your state on the map. You will see the number of seats, the link to your state's election office, and the voter helpline number, 1950.": "यह राज्य मानचित्र है। सूची से अपना राज्य चुनें, या मानचित्र पर अपने राज्य पर छुएँ। आपको सीटों की संख्या, आपके राज्य के चुनाव कार्यालय का लिंक, और मतदाता हेल्पलाइन नंबर 1950 दिखेगा।"
 };
 
-let currentLang = localStorage.getItem('voteready_lang') || 'en';
+// ---- Languages ----
+// English is the source text. Hindi lives above; the other languages load on demand from i18n/<code>.js,
+// which add their own table to VR_DICTS. Each table maps the English string to the translation.
+const VR_LANGS = [
+    { code: 'en', name: 'English', bcp: 'en-IN' },
+    { code: 'hi', name: 'हिन्दी', bcp: 'hi-IN' },
+    { code: 'kn', name: 'ಕನ್ನಡ', bcp: 'kn-IN' },
+    { code: 'ta', name: 'தமிழ்', bcp: 'ta-IN' },
+    { code: 'te', name: 'తెలుగు', bcp: 'te-IN' },
+    { code: 'ml', name: 'മലയാളം', bcp: 'ml-IN' }
+];
+const VR_DICTS = window.VR_DICTS = Object.assign(window.VR_DICTS || {}, { hi: dictionary });
+
+function vrReadLang() {
+    try {
+        const l = localStorage.getItem('voteready_lang');
+        return VR_LANGS.some(x => x.code === l) ? l : 'en';
+    } catch (_) { return 'en'; }
+}
+let currentLang = vrReadLang();
+function vrDict() { return (currentLang !== 'en' && VR_DICTS[currentLang]) || null; }
+// Translate one English string into the current language (falls back to English).
+function vrT(en) { const d = vrDict(); return (d && d[en]) || en; }
+// Fill {name} placeholders after translating.
+function vrF(en, vars) { return vrT(en).replace(/\{(\w+)\}/g, (_, k) => (vars && vars[k] != null ? vars[k] : '')); }
+window.vrT = vrT; window.vrF = vrF;
+
+function vrLoadDict(code) {
+    if (code === 'en' || VR_DICTS[code]) return Promise.resolve();
+    return new Promise((resolve) => {
+        const s = document.createElement('script');
+        s.src = 'i18n/' + code + '.js';
+        s.onload = s.onerror = () => resolve();
+        document.head.appendChild(s);
+    });
+}
 
 function translateTextNode(node) {
-    if (currentLang === 'en') return; // English is the source text; translateElement restores it from originalText.
-    if (node.nodeType === Node.TEXT_NODE && node.nodeValue.trim() !== '') {
-        if (!node.originalText) {
-            node.originalText = node.nodeValue;
-        }
-        // Match on whitespace-normalised text so multi-line HTML text nodes still hit the dictionary.
-        const normalised = node.originalText.trim().replace(/\s+/g, ' ');
-        if (dictionary[normalised]) {
-            const lead = node.originalText.match(/^\s*/)[0];
-            const trail = node.originalText.match(/\s*$/)[0];
-            node.nodeValue = lead + dictionary[normalised] + trail;
-        }
-    }
+    if (node.nodeType !== Node.TEXT_NODE || node.nodeValue.trim() === '') return;
+    if (!node.originalText) node.originalText = node.nodeValue;
+    if (currentLang === 'en') { node.nodeValue = node.originalText; return; }
+    const d = vrDict() || {};
+    // Match on whitespace-normalised text so multi-line HTML text nodes still hit the dictionary.
+    const normalised = node.originalText.trim().replace(/\s+/g, ' ');
+    const lead = node.originalText.match(/^\s*/)[0];
+    const trail = node.originalText.match(/\s*$/)[0];
+    node.nodeValue = d[normalised] ? lead + d[normalised] + trail : node.originalText;
+}
+
+function translatePlaceholder(input) {
+    if (!input.originalPlaceholder) input.originalPlaceholder = input.placeholder;
+    input.placeholder = vrT(input.originalPlaceholder);
 }
 
 function translateElement(el) {
-    if (currentLang === 'en') {
-        // Restore
-        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
-        let node;
-        while (node = walker.nextNode()) {
-            if (node.originalText) {
-                node.nodeValue = node.originalText;
-            }
-        }
-        if (el.placeholder && el.originalPlaceholder) {
-            el.placeholder = el.originalPlaceholder;
-        }
-    } else {
-        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
-        let node;
-        while (node = walker.nextNode()) {
-            // skip script and style tags
-            if (node.parentElement && (node.parentElement.tagName === 'SCRIPT' || node.parentElement.tagName === 'STYLE')) continue;
-            translateTextNode(node);
-        }
-        if (el.placeholder) {
-            if (!el.originalPlaceholder) el.originalPlaceholder = el.placeholder;
-            if (dictionary[el.originalPlaceholder]) {
-                el.placeholder = dictionary[el.originalPlaceholder];
-            }
-        }
-        // translate specific attributes if needed
-        el.querySelectorAll && el.querySelectorAll('input[placeholder]').forEach(input => {
-            if (!input.originalPlaceholder) input.originalPlaceholder = input.placeholder;
-            if (dictionary[input.originalPlaceholder]) input.placeholder = dictionary[input.originalPlaceholder];
-        });
+    const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+    let node;
+    while (node = walker.nextNode()) {
+        // skip script and style tags, and anything marked translate="no" or data-key (handled separately)
+        const p = node.parentElement;
+        if (p && (p.tagName === 'SCRIPT' || p.tagName === 'STYLE' || p.closest('[translate="no"]') || p.hasAttribute('data-key'))) continue;
+        translateTextNode(node);
     }
+    if (el.placeholder) translatePlaceholder(el);
+    el.querySelectorAll && el.querySelectorAll('[placeholder]').forEach(translatePlaceholder);
+}
+
+function syncLangButton() {
+    const btn = document.getElementById('lang-toggle');
+    if (!btn) return;
+    const cur = VR_LANGS.find(x => x.code === currentLang) || VR_LANGS[0];
+    btn.textContent = cur.name;
+    btn.setAttribute('aria-label', 'Language / भाषा: ' + cur.name);
+    btn.setAttribute('aria-expanded', 'false');
 }
 
 function applyTranslation() {
     document.documentElement.lang = currentLang;
     translateElement(document.body);
     translateDataKeys();
-    const toggleBtn = document.getElementById('lang-toggle');
-    if (toggleBtn) {
-        toggleBtn.textContent = currentLang === 'en' ? 'अ/A' : 'A/अ';
-    }
+    syncLangButton();
 }
 
 // Translates elements that carry a data-key attribute (used in dynamically injected HTML)
 function translateDataKeys(root) {
-    (root || document).querySelectorAll('[data-key]').forEach(el => {
-        el.textContent = (currentLang === 'hi' && dictionary[el.dataset.key])
-            ? dictionary[el.dataset.key]
-            : el.dataset.key;
-    });
+    (root || document).querySelectorAll('[data-key]').forEach(el => { el.textContent = vrT(el.dataset.key); });
 }
 
-function toggleLanguage() {
-    currentLang = currentLang === 'en' ? 'hi' : 'en';
-    localStorage.setItem('voteready_lang', currentLang);
+async function setLanguage(code) {
+    if (!VR_LANGS.some(x => x.code === code)) code = 'en';
+    await vrLoadDict(code);
+    currentLang = code;
+    try { localStorage.setItem('voteready_lang', code); } catch (_) { }
     applyTranslation();
-    // Pages that render data from JSON (checklist) reload the matching language file.
-    window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang: currentLang } }));
+    // Pages that render data from JSON (checklist, myths, ID wallet) re-render in the new language.
+    window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang: code } }));
+}
+window.setLanguage = setLanguage;
+
+// Kept for older callers: cycles to the next language.
+function toggleLanguage() {
+    const i = VR_LANGS.findIndex(x => x.code === currentLang);
+    setLanguage(VR_LANGS[(i + 1) % VR_LANGS.length].code);
+}
+
+// Language menu: one big button per language, each written in its own script.
+function buildLangMenu(btn) {
+    const menu = document.createElement('div');
+    menu.className = 'lang-menu';
+    menu.id = 'lang-menu';
+    menu.hidden = true;
+    menu.setAttribute('role', 'menu');
+    VR_LANGS.forEach(l => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'lang-opt';
+        b.lang = l.code;
+        b.setAttribute('role', 'menuitemradio');
+        b.setAttribute('translate', 'no');
+        b.dataset.lang = l.code;
+        b.textContent = l.name;
+        // Confirm the choice out loud, in the language itself (voice guide, when loaded).
+        b.addEventListener('click', () => { closeLangMenu(); setLanguage(l.code).then(() => { if (window.VRVoice) VRVoice.sayLangName(l.code); }); });
+        // Mouse and keyboard users can hear each name before choosing.
+        b.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse' && window.VRVoice) VRVoice.sayLangName(l.code); });
+        b.addEventListener('focus', () => { if (window.VRVoice && b.matches(':focus-visible')) VRVoice.sayLangName(l.code); });
+        menu.appendChild(b);
+    });
+    btn.setAttribute('aria-haspopup', 'true');
+    btn.setAttribute('aria-controls', 'lang-menu');
+    btn.insertAdjacentElement('afterend', menu);
+    btn.parentElement.style.position = 'relative';
+    btn.onclick = (e) => {
+        e.stopPropagation();
+        if (menu.hidden) openLangMenu(); else closeLangMenu();
+    };
+    document.addEventListener('click', (e) => { if (!menu.hidden && !menu.contains(e.target)) closeLangMenu(); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !menu.hidden) { closeLangMenu(); btn.focus(); } });
+    function openLangMenu() {
+        menu.querySelectorAll('.lang-opt').forEach(o => o.setAttribute('aria-checked', o.dataset.lang === currentLang ? 'true' : 'false'));
+        menu.hidden = false; btn.setAttribute('aria-expanded', 'true');
+        const cur = menu.querySelector('[aria-checked="true"]'); if (cur) cur.focus({ preventScroll: true });
+    }
+    function closeLangMenu() { menu.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
 }
 
 // Observe dynamic changes (for the checklist JSON rendering or AI responses)
 const observer = new MutationObserver((mutations) => {
-    if (currentLang === 'hi') {
-        mutations.forEach(mutation => {
-            mutation.addedNodes.forEach(node => {
-                if (node.nodeType === Node.ELEMENT_NODE) {
-                    translateElement(node);
-                    translateDataKeys(node);
-                } else if (node.nodeType === Node.TEXT_NODE) {
-                    translateTextNode(node);
-                }
-            });
+    if (currentLang === 'en') return;
+    mutations.forEach(mutation => {
+        mutation.addedNodes.forEach(node => {
+            if (node.nodeType === Node.ELEMENT_NODE) {
+                if (node.closest && node.closest('.lang-menu')) return;
+                translateElement(node);
+                translateDataKeys(node);
+            } else if (node.nodeType === Node.TEXT_NODE) {
+                const p = node.parentElement;
+                if (p && (p.hasAttribute('data-key') || p.closest('[translate="no"]'))) return;
+                translateTextNode(node);
+            }
         });
-    }
+    });
 });
 
 document.addEventListener('DOMContentLoaded', () => {
-    observer.observe(document.body, { childList: true, subtree: true });
-
-    // The toggle button lives in each page's navbar; bind it (create a fallback if a page lacks one).
+    // The language button lives in each page's navbar; bind it (create a fallback if a page lacks one).
     let toggleBtn = document.getElementById('lang-toggle');
     if (!toggleBtn) {
+        const wrap = document.createElement('div');
+        wrap.style.cssText = 'position:fixed;bottom:1rem;right:1rem;z-index:1050';
         toggleBtn = document.createElement('button');
         toggleBtn.id = 'lang-toggle';
         toggleBtn.type = 'button';
         toggleBtn.className = 'btn btn-outline-primary lang-toggle';
-        toggleBtn.style.cssText = 'position:fixed;bottom:1rem;right:1rem;z-index:1050';
-        document.body.appendChild(toggleBtn);
+        wrap.appendChild(toggleBtn);
+        document.body.appendChild(wrap);
     }
-    toggleBtn.textContent = currentLang === 'en' ? 'अ/A' : 'A/अ';
-    toggleBtn.onclick = toggleLanguage;
+    buildLangMenu(toggleBtn);
+    syncLangButton();
+    observer.observe(document.body, { childList: true, subtree: true });
 
-    applyTranslation();
+    if (currentLang === 'en' || VR_DICTS[currentLang]) {
+        applyTranslation();
+    } else {
+        // Show English for a moment, then switch once this language's table has loaded.
+        vrLoadDict(currentLang).then(() => {
+            applyTranslation();
+            window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang: currentLang } }));
+        });
+    }
 });
