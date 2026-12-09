@@ -34,7 +34,8 @@
         if (cur) { out.push(cur); cur = ''; }
         out.push(p.slice(0, cut + 1).trim()); p = p.slice(cut + 1).trim();
       }
-      if ((cur + ' ' + p).length > CHUNK && cur) { out.push(cur); cur = p; } else cur = cur ? cur + ' ' + p : p;
+      // The first sentence goes alone, so the voice starts as soon as possible.
+      if (cur && (!out.length || (cur + ' ' + p).length > CHUNK)) { out.push(cur); cur = p; } else cur = cur ? cur + ' ' + p : p;
     });
     if (cur) out.push(cur);
     return out;
